@@ -7,7 +7,7 @@ const adventDays = [
             <p>
                 A wonderful hike on Knox Mountain.
                 You looked so beautiful, and it made me so
-                happy to do more hobbies with you.
+                happy to do more hobbies with you!😁
             </p>
         `
     },
@@ -20,7 +20,7 @@ const adventDays = [
             <p>
                 A fun time at the corral!
                 We had just officially started dating,
-                I love thinking back to how it all began.
+                I love thinking back to how it all began and how you kidnapped me!🥰
             </p>
         `
     },
