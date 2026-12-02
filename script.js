@@ -1,0 +1,347 @@
+const adventDays = [
+    {
+        date: 1,
+        title: "A Wonderful Hike",
+        content: `
+            <img src="images/hike.JPG" class="popup-image" alt="Our hike on Knox Mountain">
+            <p>
+                A wonderful hike on Knox Mountain.
+                You looked so beautiful, and it made me so
+                happy to do more hobbies with you.
+            </p>
+        `
+    },
+
+    {
+        date: 2,
+        title: "The Corral",
+        content: `
+            <img src="images/corral.JPG" class="popup-image" alt="Our time at the corral">
+            <p>
+                A fun time at the corral!
+                We had just officially started dating,
+                I love thinking back to how it all began.
+            </p>
+        `
+    },
+
+    {
+        date: 3,
+        title: "A Memory",
+        content: `
+            <p>
+                Your message for December 3 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 4,
+        title: "Day Four",
+        content: `
+            <p>
+                Your message for December 4 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 5,
+        title: "Day Five",
+        content: `
+            <p>
+                Your message for December 5 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 6,
+        title: "Day Six",
+        content: `
+            <p>
+                Your message for December 6 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 7,
+        title: "Day Seven",
+        content: `
+            <p>
+                Your message for December 7 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 8,
+        title: "Day Eight",
+        content: `
+            <p>
+                Your message for December 8 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 9,
+        title: "Day Nine",
+        content: `
+            <p>
+                Your message for December 9 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 10,
+        title: "Day Ten",
+        content: `
+            <p>
+                Your message for December 10 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 11,
+        title: "Day Eleven",
+        content: `
+            <p>
+                Your message for December 11 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 12,
+        title: "Day Twelve",
+        content: `
+            <p>
+                Your message for December 12 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 13,
+        title: "Day Thirteen",
+        content: `
+            <p>
+                Your message for December 13 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 14,
+        title: "Day Fourteen",
+        content: `
+            <p>
+                Your message for December 14 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 15,
+        title: "Day Fifteen",
+        content: `
+            <p>
+                Your message for December 15 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 16,
+        title: "Day Sixteen",
+        content: `
+            <p>
+                Your message for December 16 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 17,
+        title: "Day Seventeen",
+        content: `
+            <p>
+                Your message for December 17 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 18,
+        title: "Day Eighteen",
+        content: `
+            <p>
+                Your message for December 18 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 19,
+        title: "Day Nineteen",
+        content: `
+            <p>
+                Your message for December 19 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 20,
+        title: "Day Twenty",
+        content: `
+            <p>
+                Your message for December 20 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 21,
+        title: "Day Twenty One",
+        content: `
+            <p>
+                Your message for December 21 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 22,
+        title: "Day Twenty Two",
+        content: `
+            <p>
+                Your message for December 22 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 23,
+        title: "Day Twenty Three",
+        content: `
+            <p>
+                Your message for December 23 goes here.
+            </p>
+        `
+    },
+
+    {
+        date: 24,
+        title: "Christmas Eve",
+        content: `
+            <p>
+                Your final message goes here.
+            </p>
+        `
+    }
+];
+
+
+const calendar = document.getElementById("calendar");
+
+const overlay = document.getElementById("overlay");
+const closeButton = document.getElementById("closeButton");
+
+const popupDay = document.getElementById("popupDay");
+const popupTitle = document.getElementById("popupTitle");
+const popupContent = document.getElementById("popupContent");
+
+
+/*
+    Get today's date.
+
+    We use the day of the month because
+    this is an advent calendar.
+*/
+
+const today = new Date();
+const currentDay = today.getDate();
+
+
+/*
+    Create all 24 calendar doors.
+*/
+
+adventDays.forEach((day) => {
+
+    const dayElement = document.createElement("div");
+
+    dayElement.classList.add("day");
+
+    const isUnlocked = day.date <= currentDay;
+
+    if (!isUnlocked) {
+        dayElement.classList.add("locked");
+    }
+
+    dayElement.innerHTML = `
+        <div class="day-number">${day.date}</div>
+
+        <div class="day-text">
+            ${isUnlocked ? "Open" : "Locked"}
+        </div>
+
+        ${
+            !isUnlocked
+                ? `<div class="lock">🔒</div>`
+                : ""
+        }
+    `;
+
+
+    /*
+        Only allow the user to click
+        days that have been unlocked.
+    */
+
+    if (isUnlocked) {
+
+        dayElement.addEventListener("click", () => {
+
+            popupDay.textContent = `DAY ${day.date}`;
+
+            popupTitle.textContent = day.title;
+
+            popupContent.innerHTML = day.content;
+
+            overlay.classList.remove("hidden");
+
+        });
+
+    }
+
+    calendar.appendChild(dayElement);
+
+});
+
+
+/*
+    Close popup.
+*/
+
+closeButton.addEventListener("click", () => {
+    overlay.classList.add("hidden");
+});
+
+
+/*
+    Clicking outside the popup also closes it.
+*/
+
+overlay.addEventListener("click", (event) => {
+
+    if (event.target === overlay) {
+        overlay.classList.add("hidden");
+    }
+
+});

@@ -1,0 +1,260 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+
+    background:
+        linear-gradient(rgba(245, 240, 232, 0.9), rgba(245, 240, 232, 0.9)),
+        #f5f0e8;
+
+    color: #3f2925;
+}
+
+/* Main page */
+
+.container {
+    width: min(1000px, 92%);
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.small-title {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    color: #9b6b61;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-weight: 400;
+    color: #6d2f2f;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #765b55;
+}
+
+/* Calendar */
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+/* Individual doors */
+
+.day {
+    position: relative;
+
+    min-height: 170px;
+
+    border: 1px solid #d8c8bb;
+    border-radius: 12px;
+
+    background: #fffaf5;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.day:hover:not(.locked) {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 30px rgba(90, 55, 45, 0.12);
+
+    background: #fffdf9;
+}
+
+.day-number {
+    font-size: 2.8rem;
+    color: #7d3838;
+}
+
+.day-text {
+    margin-top: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #96776e;
+}
+
+/* Locked days */
+
+.day.locked {
+    cursor: default;
+    background: #e8e0d8;
+    color: #9b8c83;
+}
+
+.day.locked .day-number {
+    color: #a79a91;
+}
+
+.lock {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    margin-top: 45px;
+    color: #9b7c72;
+    font-size: 0.9rem;
+}
+
+/* Popup */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(45, 28, 25, 0.55);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 10;
+}
+
+.hidden {
+    display: none;
+}
+
+.popup {
+    position: relative;
+
+    width: min(550px, 100%);
+
+    max-height: 85vh;
+    overflow-y: auto;
+
+    background: #fffaf5;
+
+    border-radius: 16px;
+
+    padding: 45px;
+
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.2);
+
+    text-align: center;
+}
+
+.close-button {
+    position: absolute;
+
+    top: 15px;
+    right: 18px;
+
+    border: none;
+    background: none;
+
+    font-size: 2rem;
+
+    color: #8b7169;
+
+    cursor: pointer;
+}
+
+.day-label {
+    font-family: Arial, sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    color: #a06e65;
+
+    margin-bottom: 10px;
+}
+
+.popup h2 {
+    font-size: 2rem;
+    font-weight: 400;
+
+    color: #6d2f2f;
+
+    margin-bottom: 20px;
+}
+
+.popup-content {
+    color: #654d47;
+    line-height: 1.7;
+}
+
+/* Images inside popup */
+
+.popup-image {
+    width: 100%;
+    max-height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    margin-top: 10px;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .calendar {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .day {
+        min-height: 140px;
+    }
+
+    .popup {
+        padding: 35px 25px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .calendar {
+        gap: 9px;
+    }
+
+    .day {
+        min-height: 120px;
+    }
+
+    .day-number {
+        font-size: 2.2rem;
+    }
+
+}
