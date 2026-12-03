@@ -27,10 +27,12 @@ const adventDays = [
 
     {
         date: 3,
-        title: "A Memory",
+        title: "A happy moment in Hillary's house",
         content: `
+            <img src="images/mirror.jpg" class="popup-image" alt="Me and my beautiful girlfriend">
             <p>
-                Your message for December 3 goes here.
+                I loved hanging out at your place, it always felt like such a safe and cozy place to me.
+                Taking pictures together was always so fun in front of your mirror!🥰
             </p>
         `
     },
