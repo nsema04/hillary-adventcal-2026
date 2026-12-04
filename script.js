@@ -39,10 +39,12 @@ const adventDays = [
 
     {
         date: 4,
-        title: "Day Four",
+        title: "Beach Day",
         content: `
+             <img src="images/beach.jpg" class="popup-image" alt="Me and my beautiful girlfriend at the beach">
             <p>
-                Your message for December 4 goes here.
+               A fun summer beach day! I loved how we always found so many fun things to do in the summer. 
+               Your summer activity lists are my favourite, and I love your hustle to hobbymax! 😁
             </p>
         `
     },
