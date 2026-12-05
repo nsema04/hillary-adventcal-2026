@@ -51,10 +51,12 @@ const adventDays = [
 
     {
         date: 5,
-        title: "Day Five",
+        title: "Halloween Together",
         content: `
+            <img src="images/halloween.JPG" class="popup-image" alt="A happy halloween together">
             <p>
-                Your message for December 5 goes here.
+                We had the cutest Halloween costume ever! It was so exciting for me to do a costume together with you,
+                you really made my Halloween special. You looked absolutely adorable!❤️
             </p>
         `
     },
