@@ -63,10 +63,12 @@ const adventDays = [
 
     {
         date: 6,
-        title: "Day Six",
+        title: "A Present For You",
         content: `
+            <img src="images/IMG_2739.JPG" class="popup-image" alt="A present for my beautiful lady! ">
             <p>
-                Your message for December 6 goes here.
+                I got this present for you from the bookstore and delivered it when you were running your booth!
+                I will always go out of my way to treat you and make you feel special, you deserve it my love!❤️
             </p>
         `
     },
