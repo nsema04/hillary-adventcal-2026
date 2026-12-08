@@ -87,10 +87,12 @@ const adventDays = [
 
     {
         date: 8,
-        title: "Day Eight",
+        title: "An Amazing Book Day!",
         content: `
+            <img src="images/IMG_1230.JPG" class="popup-image" alt="A book for my beautiful lady! ">
             <p>
-                Your message for December 8 goes here.
+                I remember we had such a fun time at the mall! I miss shopping with you lots, you always know the best deals baby!
+                You are the most fun person in the world to be at the mall with❤️
             </p>
         `
     },
