@@ -75,10 +75,12 @@ const adventDays = [
 
     {
         date: 7,
-        title: "Day Seven",
+        title: "A Tasty Meal on the Patio",
         content: `
+            <img src="images/IMG_0360.JPG" class="popup-image" alt="A and W! ">
             <p>
-                Your message for December 7 goes here.
+                We had some amazing meals on your patio, I loved being with you with that beautiful view in the background!
+                However you are much more beautiful than any view in the world!❤️
             </p>
         `
     },
