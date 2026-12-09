@@ -101,8 +101,10 @@ const adventDays = [
         date: 9,
         title: "Day Nine",
         content: `
+            <img src="images/IMG_2479.JPG" class="popup-image" alt="Ice cream after a wonderful date! ">
             <p>
-                Your message for December 9 goes here.
+                Parlour Ice Cream together after a fun date at Earls! Baby I love taking you out on dates with all my heart.
+                I seriously have an addiction to treating you...😂 I just love spending time with you and being able to do things for you, I love you❤️
             </p>
         `
     },
