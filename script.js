@@ -99,7 +99,7 @@ const adventDays = [
 
     {
         date: 9,
-        title: "Day Nine",
+        title: "Ice Cream Together After our Date!",
         content: `
             <img src="images/IMG_2479.JPG" class="popup-image" alt="Ice cream after a wonderful date! ">
             <p>
