@@ -111,10 +111,12 @@ const adventDays = [
 
     {
         date: 10,
-        title: "Day Ten",
+        title: "Meeting the Monopoly Man Together! ",
         content: `
+        <img src="images/IMG_6157.JPG" class="popup-image" alt="A fun trip to Galaxyland! ">
             <p>
-                Your message for December 10 goes here.
+                I had so much fun on our trip to Edmonton, we really did so kany things! It was also crazy
+                meeting the Monopoly Man, I honestly felt like a kid again when we were at Galaxyland❤️!
             </p>
         `
     },
