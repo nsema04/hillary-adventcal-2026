@@ -123,10 +123,12 @@ const adventDays = [
 
     {
         date: 11,
-        title: "Day Eleven",
+        title: "A Tasty Strawberry Milshake Run!",
         content: `
+            <img src="images/IMG_1177.JPG" class="popup-image" alt="A fun trip to get a milshake! ">
             <p>
-                Your message for December 11 goes here.
+                We went on so many different snack, food, and grocery runs, but I remember how special it was to get a milkshake and relax with you❤️.
+                Being with you is my favourite thing in the world and I miss you so much pookie! Good luck on your exam today!
             </p>
         `
     },
