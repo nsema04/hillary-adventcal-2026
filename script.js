@@ -135,10 +135,12 @@ const adventDays = [
 
     {
         date: 12,
-        title: "Day Twelve",
+        title: "Enjoying Some Kool Aid TOgether",
         content: `
+            <img src="images/IMG_1318.JPG" class="popup-image" alt="A fun night in with a tasty drink! ">
             <p>
-                Your message for December 12 goes here.
+                You always had such fun snacks and drinks at your place, It made me so happy how you always wanted to take care of me at your house.
+                I love all of those nights where we'd hang out, snack, put something funny on your laptop, and just be together. You make me so happy my lovely❤️.
             </p>
         `
     },
