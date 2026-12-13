@@ -147,10 +147,12 @@ const adventDays = [
 
     {
         date: 13,
-        title: "Day Thirteen",
+        title: "Moo Moo Merritt!",
         content: `
+            <img src="images/IMG_8015.HEIC" class="popup-image" alt="Moo Moo Merritt! ">
             <p>
-                Your message for December 13 goes here.
+                I had such a fun road trip to Vancouver with for your our concert trip! I remember being thrilled about even getting Moo Moo Merritt!
+                I always have the most fun trips and days whenever I am with you❤️!
             </p>
         `
     },
