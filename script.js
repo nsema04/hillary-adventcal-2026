@@ -159,10 +159,12 @@ const adventDays = [
 
     {
         date: 14,
-        title: "Day Fourteen",
+        title: "Post Burger King Run Kiss!",
         content: `
+        <img src="images/IMG_4786.jpeg" class="popup-image" alt="Burger King Run! ">
             <p>
-                Your message for December 14 goes here.
+                We looked so good in our burger king crowns, it was so much fun to pick them up🥰!
+                I also really like this photo of us heheheheh, you look beautiful my love❤️!
             </p>
         `
     },
