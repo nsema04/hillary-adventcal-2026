@@ -171,10 +171,12 @@ const adventDays = [
 
     {
         date: 15,
-        title: "Day Fifteen",
+        title: "Ice Skating Date!",
         content: `
+        <img src="images/IMG_3086.jpeg" class="popup-image" alt="Ice Skating! ">
             <p>
-                Your message for December 15 goes here.
+                Ice skating was so much fun with you baby! I am dying to go again one day!
+                This was such a fun day, we did so many things together and had so much fun skating❤️😁!
             </p>
         `
     },
