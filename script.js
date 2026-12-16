@@ -183,10 +183,12 @@ const adventDays = [
 
     {
         date: 16,
-        title: "Day Sixteen",
+        title: "Apple Picking at Davison Orchards!",
         content: `
+        <img src="images/IMG_6293.jpeg" class="popup-image" alt="Apple Picking! ">
             <p>
-                Your message for December 16 goes here.
+                Our day at Davison Orchards was so much fun! Fall and Winter are my favourite times of the year, and you make both of them so much more fun!❤️
+                I love you and all the fun activities and festivities we do together my love❤️!
             </p>
         `
     },
