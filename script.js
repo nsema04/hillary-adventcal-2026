@@ -195,10 +195,12 @@ const adventDays = [
 
     {
         date: 17,
-        title: "Day Seventeen",
+        title: "The Best Bun Mum Ever!"
         content: `
+        <img src="images/IMG_4713.jpeg" class="popup-image" alt="Bun parents! ">
             <p>
-                Your message for December 17 goes here.
+                Two parents with their beautiful child😁❤️ You are such an amazing bun mum baby, you took the best care of Bunny!
+                I know your allergies caused a lot of pain, but you were truly the best bun mum in the world by caring for him and making sure he could still binky happily❤️!
             </p>
         `
     },
