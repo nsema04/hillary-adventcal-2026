@@ -195,7 +195,7 @@ const adventDays = [
 
     {
         date: 17,
-        title: "The Best Bun Mum Ever!"
+        title: "The Best Bun Mum Ever!",
         content: `
         <img src="images/IMG_4713.jpeg" class="popup-image" alt="Bun parents! ">
             <p>
