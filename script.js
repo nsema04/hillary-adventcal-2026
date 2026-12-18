@@ -207,10 +207,12 @@ const adventDays = [
 
     {
         date: 18,
-        title: "Day Eighteen",
+        title: "Hillary's Graduation!",
         content: `
+        <img src="images/IMG_4523.jpeg" class="popup-image" alt="Hillary Graduation! ">
             <p>
-                Your message for December 18 goes here.
+                Your graduation day! It was so fun when our families went out for dinner😁❤️!
+You absolutely cooked through your degree, and you're going to cook through Law school too!💪❤️
             </p>
         `
     },
