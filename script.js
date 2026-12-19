@@ -219,10 +219,12 @@ You absolutely cooked through your degree, and you're going to cook through Law 
 
     {
         date: 19,
-        title: "Day Nineteen",
+        title: "Deadpool and Wolverine!",
         content: `
+        <img src="images/IMG_7158.jpeg" class="popup-image" alt="Deadpool and Wolverine! ">
             <p>
-                Your message for December 19 goes here.
+                I had such a fun time at Deadpool and Wolverine with you and my family! 
+                I still think it's hilarious that Dale was there😂❤️!
             </p>
         `
     },
