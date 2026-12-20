@@ -231,10 +231,12 @@ You absolutely cooked through your degree, and you're going to cook through Law 
 
     {
         date: 20,
-        title: "Day Twenty",
+        title: "A Lovely Walk Through Edmonton!",
         content: `
+        <img src="images/IMG_6108.jpeg" class="popup-image" alt="A walk in Edmonton! ">
             <p>
-                Your message for December 20 goes here.
+                I think about our Edmonton trip all the time, it was so special being with you, and on a trip!
+                That trip wouldn't have been possible without your professional planning❤️!
             </p>
         `
     },
