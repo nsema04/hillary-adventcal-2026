@@ -243,10 +243,12 @@ You absolutely cooked through your degree, and you're going to cook through Law 
 
     {
         date: 21,
-        title: "Day Twenty One",
+        title: "Best Girlfriend Ever!",
         content: `
+        <img src="images/IMG_3566.jpeg" class="popup-image" alt="Best girlfriend ever! ">
             <p>
-                Your message for December 21 goes here.
+                Baby you are the best girlfriend in the whole world, I remember when you got me GNX for valentines day🥰.
+                Your gifts and suprises are always on another level baby❤️! I love you!
             </p>
         `
     },
