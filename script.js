@@ -255,10 +255,12 @@ You absolutely cooked through your degree, and you're going to cook through Law 
 
     {
         date: 22,
-        title: "Day Twenty Two",
+        title: "The End of An Amazing Summer Trip!",
         content: `
+        <img src="images/IMG_6682.jpeg" class="popup-image" alt="Best trip ever! ">
             <p>
-                Your message for December 22 goes here.
+               It was such a sad day when you had to return home to Yellowknife, that was an incredible time together❤️!
+               I always love making itineraries and planning so many idess to do together🥰!
             </p>
         `
     },
