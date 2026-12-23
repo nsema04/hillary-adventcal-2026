@@ -267,10 +267,12 @@ You absolutely cooked through your degree, and you're going to cook through Law 
 
     {
         date: 23,
-        title: "Day Twenty Three",
+        title: "Seashell Hunting!",
         content: `
+        <img src="images/IMG_8176.jpeg" class="popup-image" alt="Seashell Hunting in Vancouver! ">
             <p>
-                Your message for December 23 goes here.
+                Baby you have the absolute best ideas for things to do, Seashell hunting was so much fun! I still have all those shells we found❤️!
+                Your passion for trying new things and expanding your hobbies is such a wonderful thing baby girl, you make life so exciting🥰.
             </p>
         `
     },
