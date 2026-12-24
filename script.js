@@ -279,10 +279,12 @@ You absolutely cooked through your degree, and you're going to cook through Law 
 
     {
         date: 24,
-        title: "Christmas Eve",
+        title: "The Love of My Life",
         content: `
+        <img src="images/IMG_2939.jpeg" class="popup-image" alt="You are the love of my life! ">
             <p>
-                Your final message goes here.
+                Merry Christmas Eve Baby! I love our professional photos so much, it seemed like the obvious choice for the final day🥰.
+                I love you so much Hillary, I hope you are having a very special and magical Christmas Eve, and I can't wait to wish yoh a Merry Christmas 🎄❤️!
             </p>
         `
     }
